@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.0.0/schema.json",
+  "name": "a199ba981b5d317aee17",
+  "displayName": "Retail performance | 2026 (simulated)",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

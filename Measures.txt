@@ -1,0 +1,9 @@
+Net sales = SUM(Retail[Sales])
+
+Gross profit = SUM(Retail[Profit])
+
+Gross margin = DIVIDE([Gross profit], [Net sales])
+
+Orders = DISTINCTCOUNT(Retail[OrderID])
+
+Average order value = DIVIDE([Net sales], [Orders])
